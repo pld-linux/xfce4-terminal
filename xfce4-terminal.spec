@@ -2,25 +2,21 @@
 Summary:	Xfce Terminal Emulator
 Summary(pl.UTF-8):	Emulator terminala dla Xfce
 Name:		xfce4-terminal
-Version:	1.1.5
+Version:	1.2.0
 Release:	1
 License:	GPL v2
 Group:		X11/Applications
-Source0:	https://archive.xfce.org/src/apps/xfce4-terminal/1.1/%{name}-%{version}.tar.xz
-# Source0-md5:	d779b64ead82330b6bbc7d500f542490
+Source0:	https://archive.xfce.org/src/apps/xfce4-terminal/1.2/%{name}-%{version}.tar.xz
+# Source0-md5:	1662d52f7ffdcfde7c4ef76fd2358947
 Patch0:		%{name}-desktop.patch
 Patch1:		wordseps.patch
 URL:		https://docs.xfce.org/apps/terminal/start
-BuildRequires:	autoconf >= 2.50
-BuildRequires:	automake >= 1:1.8
 BuildRequires:	dbus-glib-devel >= 0.62
 BuildRequires:	gettext-tools
 BuildRequires:	glib2-devel >= 1:2.10.0
 BuildRequires:	gtk+3-devel >= 3.22
 BuildRequires:	gtk-doc
 BuildRequires:	gtk-layer-shell-devel >= 0.7.0
-BuildRequires:	intltool >= 0.35.0
-BuildRequires:	libtool
 BuildRequires:	libutempter-devel
 BuildRequires:	libxfce4ui-devel >= %{xfce_version}
 BuildRequires:	meson >= 0.54.0
